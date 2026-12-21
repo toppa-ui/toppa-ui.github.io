@@ -150,3 +150,89 @@ body {
     }
 
 }
+
+/* About Section */
+
+.section {
+    padding: 100px 12%;
+}
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin-top: 10px;
+}
+
+.section-heading h2 span {
+    color: #38bdf8;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.about-text p {
+    color: #94a3b8;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-details {
+    display: grid;
+    gap: 18px;
+}
+
+.detail-card {
+    background: #111827;
+    border: 1px solid #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.detail-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+
+.detail-number {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.detail-card h4 {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+.detail-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .section {
+        padding: 70px 7%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+}
