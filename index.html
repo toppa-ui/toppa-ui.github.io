@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,490 +7,593 @@
     <title>Khutjo Mphahlele | Software Developer</title>
 
     <meta name="description"
-          content="Khutjo Mphahlele is a South African software developer interested in software development, networking and DevOps.">
+          content="Khutjo Mphahlele is an Junior Software Developer and ICT Applications Development student at the University of Mpumalanga, interested in software development, networking and DevOps.">
+
+    <meta name="theme-color" content="#f5f4ef">
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<!-- Navigation -->
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">KM<span>.</span></a>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#achievements">Achievements</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-        </ul>
-    </nav>
+<header class="site-header">
+    <div class="container nav-container">
+
+        <a href="#home" class="logo" aria-label="Khutjo Mphahlele home">
+            Khutjo<span>.</span>
+        </a>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="primary-navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
 </header>
 
-<!-- Hero Section -->
+
 <main>
-    <section id="home" class="hero">
 
-        <p class="greeting">HELLO, I'M</p>
 
-        <h1>Khutjo <span>Mphahlele.</span></h1>
+    <section id="home" class="hero-section">
+        <div class="container hero-content">
 
-        <h2>Software Developer</h2>
+            <div class="hero-copy">
+                <p class="eyebrow">HELLO, I'M</p>
 
-        <p class="intro">
-            I build digital solutions, explore emerging technologies
-            and turn ideas into practical applications.
-        </p>
+                <h1>
+                    Khutjo <span>Mphahlele.</span>
+                </h1>
 
-        <div class="hero-buttons">
-            <a href="#projects" class="btn primary-btn">
-                Explore My Work
-            </a>
+                <h2>Junior Software Developer</h2>
 
-            <a href="#contact" class="btn secondary-btn">
-                Get In Touch
-            </a>
+                <p class="hero-intro">
+                    I am interested in building useful software,
+                    understanding computer networks and learning
+                    how reliable technology systems are designed
+                    and maintained.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-primary">
+                        View my work
+                    </a>
+
+                    <a href="#contact" class="button button-secondary">
+                        Get in touch
+                    </a>
+                </div>
+            </div>
+
+            <aside class="focus-panel">
+                <p class="panel-label">AREAS OF INTEREST</p>
+
+                <div class="focus-item">
+
+                    <div>
+                        <h3>Software Development</h3>
+                        <p>Applications and practical software solutions.</p>
+                    </div>
+                </div>
+
+                <div class="focus-item">
+
+                    <div>
+                        <h3>Networking</h3>
+                        <p>Computer networks and IT infrastructure.</p>
+                    </div>
+                </div>
+
+                <div class="focus-item">
+
+                    <div>
+                        <h3>DevOps & Systems</h3>
+                        <p>Automation, deployment and system management.</p>
+                    </div>
+                </div>
+            </aside>
+
         </div>
-
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
 
-        <div class="section-heading">
-            <p class="greeting">GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
+
+    <section id="about" class="section">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-text">
+                    <h3>Building my future through technology.</h3>
+
+                    <p>
+                        I'm Khutjo Mphahlele, an a Junior Software Developer and ICT Applications
+                        Development student at the University of
+                        Mpumalanga in South Africa.
+                    </p>
+
+                    <p>
+                        My interests include software development,
+                        networking, DevOps and systems engineering.
+                        I enjoy learning how technology works and
+                        applying that knowledge to practical problems.
+                    </p>
+
+                    <p>
+                        I continue to develop my skills through
+                        academic studies, independent projects,
+                        technical practice and professional learning.
+                    </p>
+                </div>
+
+                <div class="about-facts">
+
+                    <article class="fact-card">
+                        <span class="fact-number">01</span>
+                        <h3>Problem-solving</h3>
+                        <p>Breaking down problems and working towards practical solutions.</p>
+                    </article>
+
+                    <article class="fact-card">
+                        <span class="fact-number">02</span>
+                        <h3>Continuous learning</h3>
+                        <p>Building knowledge through study, practice and experimentation.</p>
+                    </article>
+
+                    <article class="fact-card">
+                        <span class="fact-number">03</span>
+                        <h3>Technology</h3>
+                        <p>Exploring software, networks and the systems behind them.</p>
+                    </article>
+
+                </div>
+
+            </div>
         </div>
+    </section>
 
-        <div class="about-content">
 
-            <div class="about-text">
-                <h3>Building my future through technology.</h3>
 
-                <p>
-                    I'm Khutjo Mphahlele, a South African software developer
-                    and ICT Applications Development student at the
-                    University of Mpumalanga.
-                </p>
+    <section id="skills" class="section section-muted">
+        <div class="container">
 
-                <p>
-                    My interests include software development, networking,
-                    DevOps and systems engineering. I enjoy exploring
-                    technologies, developing applications and solving
-                    practical problems through technology.
-                </p>
-
-                <p>
-                    I'm continuously developing my technical skills through
-                    academic studies, independent projects and professional
-                    learning opportunities.
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M WORKING WITH</p>
+                <h2>Technical <span>Skills</span></h2>
+                <p class="section-description">
+                    Programming languages, technologies and tools
+                    I have been learning and using in my studies
+                    and practical work.
                 </p>
             </div>
 
-            <div class="about-details">
+            <div class="skills-layout">
 
-                <div class="detail-card">
-                    <span class="detail-number">01</span>
-                    <h4>Software Development</h4>
-                    <p>Creating applications and digital solutions.</p>
-                </div>
+                <article class="skill-group">
+                    <h3>Programming & Web Development</h3>
+                    <ul class="skill-list">
+                        <li>Java</li>
+                        <li>PHP</li>
+                        <li>C++</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>SQL / MySQL</li>
+                    </ul>
+                </article>
 
-                <div class="detail-card">
-                    <span class="detail-number">02</span>
-                    <h4>Networking</h4>
-                    <p>Exploring computer networks and infrastructure.</p>
-                </div>
+                <article class="skill-group">
+                    <h3>Networking & Infrastructure</h3>
+                    <ul class="skill-list">
+                        <li>Networking Fundamentals</li>
+                        <li>IP Addressing</li>
+                        <li>Subnetting</li>
+                        <li>Cisco Packet Tracer</li>
+                    </ul>
+                </article>
 
-                <div class="detail-card">
-                    <span class="detail-number">03</span>
-                    <h4>DevOps & Systems</h4>
-                    <p>Learning automation, deployment and system management.</p>
-                </div>
+                <article class="skill-group">
+                    <h3>Development Tools</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>IntelliJ IDEA</li>
+                        <li>Visual Studio Code</li>
+                        <li>XAMPP</li>
+                        <li>JavaFX</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="projects" class="section">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>My <span>Projects</span></h2>
+                <p class="section-description">
+                    A selection of programming work and practical
+                    projects from my development journey.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-topline">
+                        <span class="project-number">PROJECT 01</span>
+                        <span class="project-type">JAVA REPOSITORY</span>
+                    </div>
+
+                    <h3>Java Programming Projects</h3>
+
+                    <p>
+                        A collection of Java programming exercises
+                        and practical applications developed while
+                        learning programming and object-oriented
+                        development.
+                    </p>
+
+                    <p>
+                        The repository includes work involving
+                        programming fundamentals, classes and objects,
+                        inheritance, abstraction, arrays and
+                        problem-solving.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>OOP</span>
+                        <span>Inheritance</span>
+                        <span>Abstraction</span>
+                        <span>Arrays</span>
+                    </div>
+
+                    <a href="https://github.com/toppa-ui/java-learning-projects"
+                       class="text-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View source code <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
 
             </div>
 
-        </div>
-
-    </section>
-
-    <!-- Technical Skills Section -->
-    <section id="skills" class="skills section">
-
-        <div class="section-heading">
-            <p class="greeting">MY TECHNICAL EXPERTISE</p>
-            <h2>Technical <span>Skills</span></h2>
-            <p class="section-description">
-                Technologies and tools I use to develop applications
-                and explore solutions to technical challenges.
+            <p class="project-note">
+                More projects will be added as they are completed.
             </p>
+
         </div>
-
-        <!-- Programming Languages -->
-        <div class="skill-category">
-            <h3>Programming & Web Development</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h4>Java</h4>
-                    <p>Object-Oriented Programming</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>PHP</h4>
-                    <p>Server-Side Development</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>C++</h4>
-                    <p>Programming Fundamentals</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>HTML</h4>
-                    <p>Web Structure</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>CSS</h4>
-                    <p>Web Design & Styling</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>JavaScript</h4>
-                    <p>Interactive Web Development</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>SQL / MySQL</h4>
-                    <p>Database Management</p>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- Networking -->
-        <div class="skill-category">
-            <h3>Networking & Infrastructure</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h4>Networking</h4>
-                    <p>Network Fundamentals</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>IP Addressing</h4>
-                    <p>Subnetting & Configuration</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Cisco Packet Tracer</h4>
-                    <p>Network Simulation</p>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- Development Tools -->
-        <div class="skill-category">
-            <h3>Development Tools</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h4>Git & GitHub</h4>
-                    <p>Version Control</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>IntelliJ IDEA</h4>
-                    <p>Development Environment</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Visual Studio Code</h4>
-                    <p>Code Editor</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>XAMPP</h4>
-                    <p>Local Development Environment</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>JavaFX</h4>
-                    <p>Desktop Application Development</p>
-                </div>
-
-            </div>
-        </div>
-
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="section">
 
-        <div class="section-heading">
-            <p class="greeting">MY PROFESSIONAL DEVELOPMENT</p>
-            <h2>Licenses & <span>Certifications</span></h2>
-            <p class="section-description">
-                Professional certifications and learning achievements
-                gained through continuous technical development.
-            </p>
+
+    <section id="experience" class="section section-muted">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">PRACTICAL EXPERIENCE</p>
+                <h2>Experience & <span>Involvement</span></h2>
+                <p class="section-description">
+                    Academic support, project work and practical
+                    technical learning.
+                </p>
+            </div>
+
+            <div class="experience-grid">
+
+                <article class="content-card">
+                    <span class="card-label">ACADEMIC SUPPORT</span>
+
+                    <h3>Computer Theory & Communications Networks Tutor</h3>
+
+                    <p>
+                        Supporting students in understanding Computer
+                        Theory and Communications Networks through
+                        academic guidance, concept explanations and
+                        learning support.
+                    </p>
+
+                    <div class="card-tags">
+                        <span>Computer Theory</span>
+                        <span>Communications Networks</span>
+                        <span>Academic Support</span>
+                    </div>
+                </article>
+
+
+                <article class="content-card">
+                    <span class="card-label">SOFTWARE DEVELOPMENT</span>
+
+                    <h3>Application Development</h3>
+
+                    <p>
+                        Worked on academic and independent programming
+                        projects involving application development,
+                        web technologies, databases and software
+                        fundamentals.
+                    </p>
+
+                    <div class="card-tags">
+                        <span>Java</span>
+                        <span>PHP</span>
+                        <span>HTML & CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+
+                <article class="content-card">
+                    <span class="card-label">NETWORKING & INFRASTRUCTURE</span>
+
+                    <h3>Networking Practical Work</h3>
+
+                    <p>
+                        Practised networking concepts, IP addressing,
+                        subnetting and network simulation while
+                        exploring connected devices and infrastructure.
+                    </p>
+
+                    <div class="card-tags">
+                        <span>Networking</span>
+                        <span>IP Addressing</span>
+                        <span>Cisco Packet Tracer</span>
+                    </div>
+                </article>
+
+
+                <article class="content-card">
+                    <span class="card-label">INNOVATION PROJECT</span>
+
+                    <h3>SafeImage – Digital Safety Project</h3>
+
+                    <p>
+                        Contributed to a digital safety platform
+                        concept focused on supporting people affected
+                        by online exploitation and image-based abuse.
+                    </p>
+
+                    <div class="card-tags">
+                        <span>Software Development</span>
+                        <span>Digital Safety</span>
+                        <span>Cybersecurity</span>
+                    </div>
+                </article>
+
+            </div>
         </div>
-
-        <div class="cert-grid">
-
-            <div class="cert-card">
-                <span class="cert-issuer">CISCO</span>
-                <h3>Exploring Internet of Things with Cisco Packet Tracer</h3>
-                <p>Issued July 2026</p>
-            </div>
-
-            <div class="cert-card">
-                <span class="cert-issuer">CISCO</span>
-                <h3>Ethical Hacker</h3>
-                <p>Issued November 2025</p>
-            </div>
-
-            <div class="cert-card">
-                <span class="cert-issuer">COGNITIVE CLASS</span>
-                <h3>Data Privacy Fundamentals</h3>
-                <p>Issued October 2025</p>
-            </div>
-
-            <div class="cert-card">
-                <span class="cert-issuer">CISCO</span>
-                <h3>Introduction to Cybersecurity</h3>
-                <p>Issued October 2025</p>
-            </div>
-
-            <div class="cert-card">
-                <span class="cert-issuer">COGNITIVE CLASS</span>
-                <h3>Data Science Tools</h3>
-                <p>Issued March 2024</p>
-            </div>
-
-        </div>
-
     </section>
 
-    <!-- Achievements Section -->
+
+
+    <section id="education" class="section">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+                <h2>Education & <span>Qualifications</span></h2>
+            </div>
+
+            <div class="education-grid">
+
+                <article class="content-card">
+                        <span class="card-label status-current">
+                            CURRENTLY PURSUING
+                        </span>
+
+                    <h3>Diploma in ICT Applications Development</h3>
+
+                    <h4>University of Mpumalanga</h4>
+
+                    <p>
+                        Developing knowledge and practical skills
+                        in application development, programming,
+                        databases and information technology.
+                    </p>
+                </article>
+
+
+                <article class="content-card">
+                        <span class="card-label status-complete">
+                            COMPLETED
+                        </span>
+
+                    <h3>Higher Certificate in ICT End User Support</h3>
+
+                    <p>
+                        Completed foundational studies in information
+                        and communication technology and end-user support.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="certifications" class="section section-muted">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">CONTINUOUS LEARNING</p>
+                <h2>Licenses & <span>Certifications</span></h2>
+                <p class="section-description">
+                    Certifications and courses completed as part
+                    of my technical development.
+                </p>
+            </div>
+
+            <div class="certification-grid">
+
+                <article class="content-card">
+                    <span class="card-label">CISCO</span>
+                    <h3>Exploring Internet of Things with Cisco Packet Tracer</h3>
+                    <p class="card-date">Issued July 2026</p>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-label">CISCO</span>
+                    <h3>Ethical Hacker</h3>
+                    <p class="card-date">Issued November 2025</p>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-label">COGNITIVE CLASS</span>
+                    <h3>Data Privacy Fundamentals</h3>
+                    <p class="card-date">Issued October 2025</p>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-label">CISCO</span>
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p class="card-date">Issued October 2025</p>
+                </article>
+
+                <article class="content-card">
+                    <span class="card-label">COGNITIVE CLASS</span>
+                    <h3>Data Science Tools</h3>
+                    <p class="card-date">Issued March 2024</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+
     <section id="achievements" class="section">
+        <div class="container">
 
-        <div class="section-heading">
-            <p class="greeting">MY JOURNEY</p>
-            <h2>Technical <span>Achievements</span></h2>
-            <p class="section-description">
-                Practical experiences, technical explorations
-                and milestones in my technology journey.
-            </p>
-        </div>
-
-        <div class="achievement-grid">
-
-            <article class="achievement-card">
-                <span class="achievement-tag">NETWORKING & IoT</span>
-                <h3>Smart Home Network Simulation</h3>
-                <p>
-                    Explored connected smart home devices using
-                    Cisco Packet Tracer and a Home Gateway,
-                    demonstrating communication between networked devices.
+            <div class="section-heading">
+                <p class="eyebrow">TECHNICAL DEVELOPMENT</p>
+                <h2>Technical <span>Achievements</span></h2>
+                <p class="section-description">
+                    Practical explorations and technical milestones
+                    from my learning journey.
                 </p>
-            </article>
+            </div>
 
-            <article class="achievement-card">
-                <span class="achievement-tag">INTERNET OF THINGS</span>
-                <h3>IoT Remote Access Exploration</h3>
-                <p>
-                    Explored remote access and control of IoT devices
-                    through connected devices and network infrastructure.
-                </p>
-            </article>
+            <div class="achievement-grid">
 
-            <article class="achievement-card">
-                <span class="achievement-tag">CYBERSECURITY</span>
-                <h3>Virtualisation & Security Labs</h3>
-                <p>
-                    Explored Kali Linux in Oracle VirtualBox
-                    while developing practical knowledge of
-                    virtualisation and cybersecurity.
-                </p>
-            </article>
+                <article class="content-card">
+                    <span class="card-label">NETWORKING & IoT</span>
+                    <h3>Smart Home Network Simulation</h3>
+                    <p>
+                        Explored connected smart home devices using
+                        Cisco Packet Tracer and a Home Gateway,
+                        demonstrating communication between
+                        networked devices.
+                    </p>
+                </article>
 
-        </div>
+                <article class="content-card">
+                    <span class="card-label">INTERNET OF THINGS</span>
+                    <h3>IoT Remote Access Exploration</h3>
+                    <p>
+                        Explored remote access and control of IoT
+                        devices through connected devices and
+                        network infrastructure.
+                    </p>
+                </article>
 
-        <div class="linkedin-link">
+                <article class="content-card">
+                    <span class="card-label">CYBERSECURITY</span>
+                    <h3>Virtualisation & Security Labs</h3>
+                    <p>
+                        Explored Kali Linux using Oracle VirtualBox
+                        while developing practical knowledge of
+                        virtualisation and cybersecurity.
+                    </p>
+                </article>
+
+            </div>
+
             <a href="https://www.linkedin.com/in/khutjo-mphahlele-217972338"
+               class="text-link external-link"
                target="_blank"
                rel="noopener noreferrer">
-                View my LinkedIn profile →
+                View my LinkedIn profile <span aria-hidden="true">↗</span>
             </a>
-        </div>
 
+        </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section">
 
-        <div class="section-heading">
-            <p class="greeting">MY ACADEMIC JOURNEY</p>
-            <h2>Education & <span>Qualifications</span></h2>
-            <p class="section-description">
-                My academic background and continued learning
-                in information and communication technology.
-            </p>
-        </div>
 
-        <div class="education-list">
+    <section id="contact" class="section contact-section">
+        <div class="container">
 
-            <article class="education-card">
-                <span class="education-status">CURRENTLY PURSUING</span>
+            <div class="contact-panel">
+                <p class="eyebrow">LET'S CONNECT</p>
 
-                <h3>Diploma in ICT Applications Development</h3>
-
-                <h4>University of Mpumalanga</h4>
+                <h2>Have a project or opportunity in mind?</h2>
 
                 <p>
-                    Developing knowledge and practical skills in
-                    application development, programming, databases
-                    and information technology.
+                    I'm open to connecting with people in technology,
+                    learning about opportunities and collaborating
+                    on meaningful projects.
                 </p>
 
-            </article>
+                <div class="contact-links">
+                    <a href="https://github.com/toppa-ui"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button button-light">
+                        GitHub profile
+                    </a>
 
-            <article class="education-card">
-                <span class="education-status completed">COMPLETED</span>
-
-                <h3>Higher Certificate in ICT End User Support</h3>
-
-                <p>
-                    Completed foundational studies in information
-                    and communication technology and end-user support.
-                </p>
-
-            </article>
+                    <a href="https://www.linkedin.com/in/khutjo-mphahlele-217972338"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button button-outline-light">
+                        LinkedIn profile
+                    </a>
+                </div>
+            </div>
 
         </div>
-
     </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-
-        <div class="section-heading">
-            <p class="greeting">WHAT I'VE WORKED ON</p>
-            <h2>Practical <span>Experience</span></h2>
-            <p class="section-description">
-                Applying technology knowledge through
-                practical projects, technical exploration
-                and collaborative innovation.
-            </p>
-        </div>
-
-        <div class="experience-list">
-
-            <article class="experience-card">
-
-            <span class="experience-category">
-                SOFTWARE DEVELOPMENT
-            </span>
-
-                <h3>Application Development</h3>
-
-                <p>
-                    Developed academic and independent projects
-                    involving web applications, programming,
-                    database management and software solutions.
-                </p>
-
-                <span class="experience-tech">
-                Java · PHP · HTML · CSS · JavaScript
-            </span>
-
-            </article>
-
-            <article class="experience-card">
-
-            <span class="experience-category">
-                NETWORKING & INFRASTRUCTURE
-            </span>
-
-                <h3>Networking Practical Experience</h3>
-
-                <p>
-                    Explored networking concepts, IP addressing,
-                    subnetting, routing, switching and network
-                    simulations using Cisco Packet Tracer.
-                </p>
-
-                <span class="experience-tech">
-                Networking · Cisco Packet Tracer
-            </span>
-
-            </article>
-
-            <article class="experience-card">
-
-            <span class="experience-category">
-                INNOVATION & COLLABORATION
-            </span>
-
-                <h3>SafeImage – Digital Innovation Project</h3>
-
-                <p>
-                    Contributed to the development of a digital
-                    safety platform concept focused on supporting
-                    victims of online exploitation and image-based abuse.
-                </p>
-
-                <span class="experience-tech">
-                Software Development · AI Concepts · Cybersecurity
-            </span>
-
-            </article>
-
-        </div>
-
-    </section>
-
-    <!-- Academic Tutoring Experience -->
-    <article class="experience-card">
-
-    <span class="experience-category">
-        ACADEMIC & TECHNICAL SUPPORT
-    </span>
-
-        <h3>Computer Theory & Communications Networks Tutor</h3>
-
-        <p>
-            Supporting students in understanding Computer Theory
-            and Communications Networks through academic guidance,
-            concept explanations and learning support.
-
-            Helping students strengthen their understanding of
-            computing principles, communication networks and
-            fundamental networking concepts.
-        </p>
-
-        <span class="experience-tech">
-        Computer Theory · Communications Networks ·
-        Academic Support · Communication · Problem-Solving
-    </span>
-
-    </article>
 
 </main>
 
-<script src="script.js"></script>
+
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>© <span id="current-year">2026</span> Khutjo Mphahlele</p>
+        <p>Built with HTML, CSS & JavaScript.</p>
+    </div>
+</footer>
 
 </body>
 </html>
